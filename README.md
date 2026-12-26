@@ -1,6 +1,8 @@
 # agentseal-mcp
 
 [![agentseal-mcp MCP server](https://glama.ai/mcp/servers/JoeyBrar/agentseal-mcp/badges/card.svg)](https://glama.ai/mcp/servers/JoeyBrar/agentseal-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-joeybrar-agentseal-mcp-d79b2ad2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-joeybrar-agentseal-mcp-d79b2ad2)
+
 
 MCP server for [AgentSeal](https://agentseal.io). Tamper-proof audit logs for AI agents, using SHA-256 hash chains.
 
